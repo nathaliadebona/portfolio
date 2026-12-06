@@ -612,6 +612,29 @@ const projetos = {
         ]
     },
 
+    'retrorec': {
+        nome: 'RetroRec',
+        tipo: 'app',
+        destaque: false,
+        imagem: 'imagens/projetos/retrorec/principal.webp',
+        descricao: {
+            pt: 'Extensão do Chrome para gravar a tela, com visual inspirado em filmadoras antigas. Você escolhe uma aba, uma janela ou um monitor inteiro e grava com a sua voz, com o som do computador, com os dois misturados ou sem áudio. Ao parar, o vídeo aparece em uma prévia na própria página e só é baixado em .webm se você clicar em Baixar vídeo. Feita com HTML, CSS e JavaScript puros e Manifest V3, usando getDisplayMedia, MediaRecorder e a Web Audio API para misturar os áudios. Meu projeto de aprendizado de extensões de navegador.',
+            en: 'Chrome extension for recording your screen, with a look inspired by old camcorders. You pick a tab, a window or a whole monitor and record with your voice, with the computer sound, with both mixed together or with no audio. When you stop, the video shows up in a preview on the page and is only downloaded as a .webm file if you click Download video. Built with plain HTML, CSS and JavaScript and Manifest V3, using getDisplayMedia, MediaRecorder and the Web Audio API to mix the audio. My learning project for browser extensions.'
+        },
+        ano: 2026,
+        github: 'https://github.com/nathaliadebona/screen-recorder',
+        resumo: {
+            pt: 'Extensão do Chrome que grava a tela com a sua voz e o som do computador, com prévia antes de baixar.',
+            en: 'Chrome extension that records your screen with your voice and the computer sound, with a preview before downloading.'
+        },
+        tecnologias: ['HTML', 'CSS', 'JavaScript', 'Manifest V3', 'MediaRecorder', 'Web Audio API'],
+        galeria: [
+            'imagens/projetos/retrorec/galeria-1.webp',
+            'imagens/projetos/retrorec/galeria-2.webp',
+            'imagens/projetos/retrorec/galeria-3.webp'
+        ]
+    },
+
     'quotely': {
         nome: 'Quotely',
         tipo: 'app',
