@@ -636,6 +636,29 @@ const projetos = {
         ]
     },
 
+    'cvfacil': {
+        nome: 'CVfácil',
+        tipo: 'backend',
+        destaque: false,
+        imagem: 'imagens/projetos/cvfacil/principal.webp',
+        descricao: {
+            pt: 'Criador de currículos: escolha entre 3 modelos e 4 cores, preencha os dados e veja o currículo se montar ao lado em tempo real. Dá para salvar vários currículos, abrir de novo para editar, duplicar para adaptar a outra vaga, buscar por nome, ordenar e baixar em PDF, com estilos de impressão em A4. Meu projeto de aprendizado de backend: Node.js e Express com uma API de rotas e banco de dados SQLite, validação de tudo o que chega no servidor, consultas protegidas contra SQL injection e textos inseridos com textContent para evitar XSS.',
+            en: 'Resume builder: pick one of 3 layouts and 4 colors, fill in your details and watch the resume take shape next to the form in real time. You can save several resumes, reopen them to edit, duplicate one to tailor it to another job, search by name, sort and download as a PDF, with A4 print styles. My backend learning project: Node.js and Express with a routed API and a SQLite database, validation of everything the server receives, queries protected against SQL injection and texts inserted with textContent to avoid XSS.'
+        },
+        ano: 2026,
+        github: 'https://github.com/nathaliadebona/cvfacil',
+        resumo: {
+            pt: 'Monte currículos com modelos e cores, salve vários em um banco de dados e baixe em PDF, usando Node.js, Express e SQLite.',
+            en: 'Build resumes with layouts and colors, save several in a database and download them as PDF, using Node.js, Express and SQLite.'
+        },
+        tecnologias: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express', 'SQLite'],
+        galeria: [
+            'imagens/projetos/cvfacil/galeria-1.webp',
+            'imagens/projetos/cvfacil/galeria-2.webp',
+            'imagens/projetos/cvfacil/galeria-3.webp'
+        ]
+    },
+
     'focus-flow': {
         nome: 'Focus & Flow',
         tipo: 'app',
