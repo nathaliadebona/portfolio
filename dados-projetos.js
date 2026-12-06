@@ -239,17 +239,17 @@ const projetos = {
         destaque: false,
         imagem: 'imagens/projetos/cafe-velvet/hero.webp',
         descricao: {
-            pt: 'Site institucional de uma cafeteria fictícia em Florianópolis com cinco páginas: Home, Sobre, Cardápio, Galeria e Contato. Inclui tabelas de preços com zebra striping, galeria em CSS Grid e formulário de contato. Um dos meus primeiros trabalhos mais completos, feito só com HTML e CSS.',
-            en: 'Institutional website for a fictional coffee shop in Florianópolis with five pages: Home, About, Menu, Gallery and Contact. Includes price tables with zebra striping, a CSS Grid gallery and a contact form. One of my first most complete projects, built with HTML and CSS only.'
+            pt: 'Site institucional de uma cafeteria fictícia em Florianópolis, com cinco páginas: Home, Sobre, Cardápio, Galeria e Contato. Nasceu como um dos meus primeiros projetos completos e foi totalmente redesenhado, com visual aconchegante e artesanal, abordagem mobile-first, menu em botão no celular, cardápio em lista com pontilhado, galeria em mural com colunas CSS e formulário estilizado. As imagens foram otimizadas para WebP (de 37 MB para cerca de 0,5 MB) e todas as páginas chegam a 100 em Acessibilidade, Boas práticas e SEO no Lighthouse.',
+            en: 'Institutional website for a fictional coffee shop in Florianópolis, with five pages: Home, About, Menu, Gallery and Contact. It started as one of my first complete projects and was fully redesigned, with a cozy, handcrafted look, a mobile-first approach, a button menu on mobile, a menu list with dotted leaders, a masonry gallery built with CSS columns and a styled contact form. Images were optimized to WebP (from 37 MB down to about 0.5 MB) and every page scores 100 in Accessibility, Best Practices and SEO on Lighthouse.'
         },
         link: 'https://nathaliadebona.github.io/cafe-velvet/',
         ano: 2026,
         github: 'https://github.com/nathaliadebona/cafe-velvet',
         resumo: {
-            pt: 'Site institucional de uma cafeteria fictícia em Florianópolis, com cardápio em tabelas, galeria e contato.',
-            en: 'Institutional website for a fictional coffee shop in Florianópolis, with a menu in tables, a gallery and a contact page.'
+            pt: 'Site de uma cafeteria fictícia em Florianópolis, redesenhado do zero: mobile-first, acessível e otimizado.',
+            en: 'Website for a fictional coffee shop in Florianópolis, redesigned from scratch: mobile-first, accessible and optimized.'
         },
-        tecnologias: ['HTML', 'CSS', 'Google Fonts'],
+        tecnologias: ['HTML', 'CSS', 'JavaScript', 'Google Fonts'],
         galeria: [
             'imagens/projetos/cafe-velvet/galeria-1.webp',
             'imagens/projetos/cafe-velvet/galeria-2.webp',
