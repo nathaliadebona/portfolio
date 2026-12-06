@@ -612,6 +612,30 @@ const projetos = {
         ]
     },
 
+    'quotely': {
+        nome: 'Quotely',
+        tipo: 'app',
+        destaque: false,
+        imagem: 'imagens/projetos/quotely/principal.webp',
+        descricao: {
+            pt: 'Calculadora de orçamento para freelancers, com visual de recibo. Você cadastra os seus próprios serviços, escolhe se cobra por hora, dia ou projeto, ajusta as quantidades e liga a urgência (+20%) quando precisar. A nota na tela se atualiza enquanto você digita a marca, o cliente, a validade, o pagamento e as observações. Dá para copiar o orçamento como texto, pronto para o WhatsApp, ou baixar em PDF. Feito com HTML, CSS e JavaScript puros, com layout responsivo, diálogo nativo e atenção à acessibilidade.',
+            en: 'Quote calculator for freelancers, designed like a paper receipt. You add your own services, choose whether to charge per hour, day or project, adjust the quantities and turn on a rush fee (+20%) when needed. The receipt on screen updates as you type the brand, the client, the validity, the payment method and the notes. You can copy the quote as text, ready for WhatsApp, or download it as a PDF. Built with plain HTML, CSS and JavaScript, with a responsive layout, a native dialog and a focus on accessibility.'
+        },
+        link: 'https://nathaliadebona.github.io/quotely/',
+        ano: 2026,
+        github: 'https://github.com/nathaliadebona/quotely',
+        resumo: {
+            pt: 'Monte orçamentos em formato de recibo, cobrando por hora, dia ou projeto, e envie por texto ou PDF.',
+            en: 'Build receipt-style quotes, charging per hour, day or project, and send them as text or PDF.'
+        },
+        tecnologias: ['HTML', 'CSS', 'JavaScript'],
+        galeria: [
+            'imagens/projetos/quotely/galeria-1.webp',
+            'imagens/projetos/quotely/galeria-2.webp',
+            'imagens/projetos/quotely/galeria-3.webp'
+        ]
+    },
+
     'focus-flow': {
         nome: 'Focus & Flow',
         tipo: 'app',
