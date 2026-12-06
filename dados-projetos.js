@@ -590,6 +590,28 @@ const projetos = {
         ]
     },
 
+    'pixel-lote': {
+        nome: 'Pixel Lote',
+        tipo: 'app',
+        destaque: false,
+        imagem: 'imagens/projetos/pixel-lote/principal.webp',
+        descricao: {
+            pt: 'Editor de imagens em lote que roda direto no navegador: solte várias fotos, escolha a largura, a qualidade e uma marca-d\'água, e baixe todas já prontas. Usa o canvas do JavaScript para redimensionar mantendo a proporção, comprimir em JPEG e escrever o texto por cima. Nenhuma imagem é enviada para servidor. Visual de estúdio escuro, arrastar e soltar, layout responsivo e navegação pelo teclado.',
+            en: 'Batch image editor that runs right in the browser: drop several photos, choose the width, the quality and a watermark, and download them all ready. It uses the JavaScript canvas to resize while keeping the proportions, compress to JPEG and write the text on top. No image is sent to a server. Dark studio look, drag and drop, responsive layout and keyboard navigation.'
+        },
+        link: 'https://nathaliadebona.github.io/pixel-lote/',
+        ano: 2026,
+        github: 'https://github.com/nathaliadebona/pixel-lote',
+        resumo: {
+            pt: 'Redimensione, comprima e aplique marca-d\'água em várias fotos de uma vez, direto no navegador.',
+            en: 'Resize, compress and watermark several photos at once, right in the browser.'
+        },
+        tecnologias: ['HTML', 'CSS', 'JavaScript', 'Canvas'],
+        galeria: [
+            'imagens/projetos/pixel-lote/galeria.webp'
+        ]
+    },
+
     'focus-flow': {
         nome: 'Focus & Flow',
         tipo: 'app',
