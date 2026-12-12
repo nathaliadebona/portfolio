@@ -2,7 +2,7 @@ const projetos = {
     'kairo': {
         nome: 'Kairo',
         tipo: 'app',
-        destaque: true,
+        destaque: false,
         imagem: 'imagens/projetos/kairo/hero.webp',
         descricao: {
             pt: 'App de gestão para assistentes virtuais e freelancers, nascido da minha própria rotina de trabalho. Reúne em um só lugar o que antes ficava espalhado entre Clockify, Notion e Google Sheets: registro de tempo, tarefas por cliente e controle financeiro.',
@@ -593,7 +593,7 @@ const projetos = {
     'pixel-lote': {
         nome: 'Pixel Lote',
         tipo: 'app',
-        destaque: false,
+        destaque: true,
         imagem: 'imagens/projetos/pixel-lote/principal.webp',
         descricao: {
             pt: 'Editor de imagens em lote que roda direto no navegador: solte várias fotos, escolha a largura, o formato (JPEG, PNG ou WebP), a qualidade e uma marca-d\'água de texto ou de logo, veja a prévia ao vivo e baixe tudo de uma vez, em um arquivo .zip se preferir. Usa o canvas do JavaScript para redimensionar mantendo a proporção, comprimir e desenhar a marca-d\'água na posição, cor, opacidade e tamanho escolhidos. Mostra quanto cada foto e o lote inteiro economizaram, e lembra as suas configurações. Nenhuma imagem é enviada para servidor. Visual de estúdio escuro, arrastar e soltar, layout responsivo e navegação pelo teclado.',
