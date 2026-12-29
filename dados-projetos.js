@@ -50,7 +50,7 @@ const projetos = {
     'sprint-planner': {
         nome: 'Sprint',
         tipo: 'pagina-unica',
-        destaque: true,
+        destaque: false,
         imagem: 'imagens/projetos/sprint-planner/principal.webp',
         descricao: {
             pt: 'Landing page de um planner fictício de rotina e produtividade, em estilo neo-brutalista: bordas grossas, sombras duras, adesivos levemente girados e botões que afundam ao clicar. As páginas do planner são desenhadas só com HTML e CSS, e a galeria rola na horizontal no celular. Construída pensando primeiro no celular.',
@@ -657,6 +657,29 @@ const projetos = {
             'imagens/projetos/quotely/galeria-1.webp',
             'imagens/projetos/quotely/galeria-2.webp',
             'imagens/projetos/quotely/galeria-3.webp'
+        ]
+    },
+
+    'aprove': {
+        nome: 'Aprovê',
+        tipo: 'backend',
+        destaque: true,
+        imagem: 'imagens/projetos/aprove/principal.webp',
+        descricao: {
+            pt: 'Portal de aprovação de materiais para quem cria artes e apresentações para clientes. Quem envia cria o projeto, sobe imagens e PDFs e compartilha um link com senha. O cliente não precisa de conta: ele comenta clicando em cima do material e aprova ou pede ajuste em cada imagem ou página. Os comentários podem ser respondidos, e o painel mostra o status de cada projeto. Foi meu mergulho no backend com Node, Express e SQLite: contas, senhas protegidas, upload de arquivos, PDFs exibidos página por página e site em português e inglês. Visual colorido, com contornos grossos, sombras duras e botões grandes.',
+            en: 'Material approval portal for people who create artwork and presentations for clients. The sender creates a project, uploads images and PDFs and shares a password-protected link. Clients do not need an account: they click on the material to comment, then approve it or request changes on each image or page. Comments can be answered, and the dashboard shows the status of every project. This was my deep dive into backend with Node, Express and SQLite: accounts, hashed passwords, file uploads, PDFs shown page by page and a site in Portuguese and English. Colorful look with thick outlines, hard shadows and big buttons.'
+        },
+        ano: 2026,
+        github: 'https://github.com/nathaliadebona/aprove',
+        resumo: {
+            pt: 'Portal onde o cliente comenta em cima da arte ou do PDF e aprova ou pede ajuste, sem o feedback se perder em conversas.',
+            en: 'A portal where clients comment right on the artwork or PDF and approve it or request changes, with no feedback lost in chats.'
+        },
+        tecnologias: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express', 'SQLite', 'PDF.js'],
+        galeria: [
+            'imagens/projetos/aprove/galeria-1.webp',
+            'imagens/projetos/aprove/galeria-2.webp',
+            'imagens/projetos/aprove/galeria-3.webp'
         ]
     },
 
