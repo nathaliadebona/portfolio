@@ -188,6 +188,38 @@
     gap: 1rem;
 }
 
+#ampliado-modal {
+    max-width: 90vw;
+    margin: auto;
+    padding: 1rem;
+    border: none;
+    border-radius: 1.25rem;
+    background-color: var(--cor-fundo);
+}
+
+#ampliado-modal::backdrop {
+    background-color: rgba(43, 31, 26, 0.8);
+}
+
+#imagem-ampliada {
+    max-width: 100%;
+    max-height: 80vh;
+}
+
+#btn-fechar {
+    display: block;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-left: auto;
+    margin-bottom: 0.75rem;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.125rem;
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque);
+    cursor: pointer;
+}
+
 @media (max-width: 48rem) {
     .projeto-main {
         padding: 5rem 1.5rem 3rem;
@@ -281,5 +313,12 @@
     .proximo-botoes .btn {
         width: 100%;
         justify-content: center;
+    }
+
+    #btn-fechar {
+        width: 2.25rem;
+        height: 2.25rem;
+        margin-bottom: 0.5rem;
+        font-size: 1rem;
     }
 }

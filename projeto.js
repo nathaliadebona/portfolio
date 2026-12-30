@@ -86,5 +86,17 @@ if (!projeto) {
     document.getElementById('proximo-link').href = `projeto.html?id=${proximoId}`;
 
     document.title = `${projeto.nome} | Nathália de Bona`;
+
+    const ampliadoModal = document.getElementById('ampliado-modal');
+    const imagemAmpliada = document.getElementById('imagem-ampliada');
+    const galeriaGrade = document.getElementById('galeria-grade');
+
+    galeriaGrade.addEventListener('click', (event) => {
+        if (event.target.tagName === 'IMG') {
+            imagemAmpliada.src = event.target.src;
+            imagemAmpliada.alt = event.target.alt;
+            ampliadoModal.showModal();
+        }
+    });
 }
 
