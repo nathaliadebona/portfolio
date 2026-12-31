@@ -27,7 +27,7 @@ const projetos = {
         nome: 'Vanity',
         tipo: 'backend',
         destaque: true,
-        imagem: 'imagens/projetos/vanity/hero.webp',
+        imagem: 'imagens/projetos/vanity/capa.webp',
         descricao: {
             pt: 'App de reviews de produtos de beleza — a ideia veio de uma amiga e eu amei tanto que resolvi construir. Meu projeto mais desafiador até agora e os primeiros passos reais em backend: cadastro e login de usuários, perfis, avaliações e muito mais. A estética é tudo que eu gosto — e as funcionalidades, tudo que nunca tinha feito antes.',
             en: 'Beauty product review app — the idea came from a friend and I loved it so much I decided to build it. My most challenging project yet and my first real steps in backend: user registration and login, profiles, reviews and much more. The aesthetic is everything I love — and the features, everything I had never done before.'
@@ -41,6 +41,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Firebase'],
         galeria: [
+            'imagens/projetos/vanity/hero.webp',
             'imagens/projetos/vanity/galeria-1.webp',
             'imagens/projetos/vanity/galeria-2.webp',
             'imagens/projetos/vanity/galeria-3.webp'
