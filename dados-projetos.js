@@ -271,7 +271,7 @@ const projetos = {
         nome: 'Lumière Atelier de Aromas',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/lumiere/principal.webp',
+        imagem: 'imagens/projetos/lumiere/capa.webp',
         descricao: {
             pt: 'Site de uma marca artesanal fictícia de velas de soja e sabonetes naturais. Quatro páginas com identidade visual refinada, banner responsivo com três tamanhos diferentes, carrossel de imagens nos produtos e sombra animada no header ao rolar. Um dos projetos que mais me orgulho esteticamente.',
             en: 'Website for a fictional artisanal brand of soy candles and natural soaps. Four pages with a refined visual identity, responsive banner in three different sizes, image carousel on products and animated header shadow on scroll. One of the projects I\'m most proud of aesthetically.'
@@ -285,6 +285,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Font Awesome', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/lumiere/principal.webp',
             'imagens/projetos/lumiere/galeria-1.webp',
             'imagens/projetos/lumiere/galeria-2.webp',
             'imagens/projetos/lumiere/galeria-3.webp'
@@ -320,7 +321,7 @@ const projetos = {
         nome: 'Isabela Voss',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/isabela-voss/principal.webp',
+        imagem: 'imagens/projetos/isabela-voss/capa.webp',
         descricao: {
             pt: 'Site portfólio de uma consultora de imagem e personal stylist. Um projeto que estava na gaveta e resolvi finalizar — simples, mas que fechou um ciclo e manteve o ritmo de entrega.',
             en: 'Portfolio website for a fictional image consultant and personal stylist. A project that had been sitting in a drawer that I decided to finish — simple, but it closed a cycle and kept the delivery rhythm going.'
@@ -334,6 +335,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Font Awesome', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/isabela-voss/principal.webp',
             'imagens/projetos/isabela-voss/galeria-1.webp',
             'imagens/projetos/isabela-voss/galeria-2.webp'
         ]
@@ -343,7 +345,7 @@ const projetos = {
         nome: 'Mendes & Braga Incorporações',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/mendes-braga/principal.webp',
+        imagem: 'imagens/projetos/mendes-braga/capa.webp',
         descricao: {
             pt: 'Site institucional de uma incorporadora fictícia de alto padrão. Primeiro desafio fora dos estilos que eu estava acostumada — mais sóbrio e corporativo. Inclui menu hambúrguer, contador de números animado com IntersectionObserver e validação customizada de formulário com mensagens de erro inline.',
             en: 'Institutional website for a fictional high-end real estate developer. My first challenge outside the styles I was used to — more sober and corporate. Includes a hamburger menu, animated number counter with IntersectionObserver and custom form validation with inline error messages.'
@@ -357,6 +359,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Font Awesome', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/mendes-braga/principal.webp',
             'imagens/projetos/mendes-braga/galeria-1.webp',
             'imagens/projetos/mendes-braga/galeria-2.webp',
             'imagens/projetos/mendes-braga/galeria-3.webp'
@@ -367,7 +370,7 @@ const projetos = {
         nome: 'Duarte Studio',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/duarte-studio/principal.webp',
+        imagem: 'imagens/projetos/duarte-studio/capa.webp',
         descricao: {
             pt: 'Site portfólio de um estúdio de fotografia e vídeo fictício com estética editorial inspirada em revistas de moda. Meu primeiro projeto bilíngue PT/EN, com lightbox interativo no portfólio, menu hambúrguer e toggle de idioma via dataset. O mais trabalhoso até então — e o mais recompensador.',
             en: 'Portfolio website for a fictional photography and video studio with an editorial aesthetic inspired by fashion magazines. My first bilingual PT/EN project, with an interactive lightbox in the portfolio, hamburger menu and language toggle via dataset. The most demanding so far — and the most rewarding.'
@@ -381,6 +384,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Font Awesome', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/duarte-studio/principal.webp',
             'imagens/projetos/duarte-studio/galeria-1.webp',
             'imagens/projetos/duarte-studio/galeria-2.webp',
             'imagens/projetos/duarte-studio/galeria-3.webp'
