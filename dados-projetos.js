@@ -595,7 +595,7 @@ const projetos = {
         nome: 'Pixel Lote',
         tipo: 'app',
         destaque: true,
-        imagem: 'imagens/projetos/pixel-lote/principal.webp',
+        imagem: 'imagens/projetos/pixel-lote/capa.webp',
         descricao: {
             pt: 'Editor de imagens em lote que roda direto no navegador: solte várias fotos, escolha a largura, o formato (JPEG, PNG ou WebP), a qualidade e uma marca-d\'água de texto ou de logo, veja a prévia ao vivo e baixe tudo de uma vez, em um arquivo .zip se preferir. Usa o canvas do JavaScript para redimensionar mantendo a proporção, comprimir e desenhar a marca-d\'água na posição, cor, opacidade e tamanho escolhidos. Mostra quanto cada foto e o lote inteiro economizaram, e lembra as suas configurações. Nenhuma imagem é enviada para servidor. Visual de estúdio escuro, arrastar e soltar, layout responsivo e navegação pelo teclado.',
             en: 'Batch image editor that runs right in the browser: drop several photos, choose the width, the format (JPEG, PNG or WebP), the quality and a text or logo watermark, see a live preview and download everything at once, as a .zip file if you prefer. It uses the JavaScript canvas to resize while keeping the proportions, compress and draw the watermark in the chosen position, color, opacity and size. It shows how much each photo and the whole batch saved, and remembers your settings. No image is sent to a server. Dark studio look, drag and drop, responsive layout and keyboard navigation.'
