@@ -101,7 +101,7 @@ const projetos = {
         nome: 'Fio & Linha',
         tipo: 'backend',
         destaque: false,
-        imagem: 'imagens/projetos/fio-e-linha/principal.webp',
+        imagem: 'imagens/projetos/fio-e-linha/capa.webp',
         descricao: {
             pt: 'Sistema de controle de estoque para uma loja fictícia de roupa feminina. A equipe cadastra as peças por categoria e tamanho, dá baixa nas vendas em poucos cliques, consulta o histórico, registra devoluções sem perder a venda original e gerencia quem tem acesso. Meu projeto de aprendizado com um backend simples: Node.js e Express guardando os dados em arquivos JSON, com login por token e senhas protegidas com hash.',
             en: 'Inventory control system for a fictional women\'s clothing store. The team registers items by category and size, records sales in a few clicks, checks the history, logs returns without losing the original sale and manages who has access. My learning project with a simple backend: Node.js and Express storing data in JSON files, with token login and hashed passwords.'
@@ -114,6 +114,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express', 'JSON'],
         galeria: [
+            'imagens/projetos/fio-e-linha/principal.webp',
             'imagens/projetos/fio-e-linha/galeria-1.webp',
             'imagens/projetos/fio-e-linha/galeria-2.webp',
             'imagens/projetos/fio-e-linha/galeria-3.webp'
@@ -479,7 +480,7 @@ const projetos = {
         nome: 'DevPocket',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/devpocket/principal.webp',
+        imagem: 'imagens/projetos/devpocket/capa.webp',
         descricao: {
             pt: 'Guia de referência rápida para desenvolvedores front-end, com snippets de HTML, CSS e JavaScript organizados por categoria. Permite buscar por palavra-chave, copiar o código com um clique e favoritar os snippets mais usados — tudo salvo no localStorage. Um projeto utilitário que nasceu da própria rotina de estudos.',
             en: 'A quick reference guide for front-end developers, with HTML, CSS and JavaScript snippets organized by category. Allows searching by keyword, copying code with one click and bookmarking the most-used snippets — all saved to localStorage. A utility project born from the study routine itself.'
@@ -493,6 +494,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/devpocket/principal.webp',
             'imagens/projetos/devpocket/galeria-1.webp',
             'imagens/projetos/devpocket/galeria-2.webp',
             'imagens/projetos/devpocket/galeria-3.webp'
@@ -527,7 +529,7 @@ const projetos = {
         nome: 'Moody',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/moody/principal.webp',
+        imagem: 'imagens/projetos/moody/capa.webp',
         descricao: {
             pt: 'App de rastreamento de humor diário com check-in em duas etapas (humor e horas de sono), saudação dinâmica por horário, diário pessoal com histórico filtrável e paginação, e gráfico mensal de barras com rolagem horizontal. Cor de fundo da página muda conforme o humor predominante dos últimos 5 registros. Todos os dados ficam no localStorage.',
             en: 'A daily mood tracking app with a two-step check-in (mood and sleep hours), time-based dynamic greeting, a personal journal with filterable history and pagination, and a monthly bar chart with horizontal scroll. The page background color changes according to the predominant mood from the last 5 entries. All data is stored in localStorage.'
@@ -541,6 +543,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'localStorage'],
         galeria: [
+            'imagens/projetos/moody/principal.webp',
             'imagens/projetos/moody/galeria-1.webp',
             'imagens/projetos/moody/galeria-2.webp',
             'imagens/projetos/moody/galeria-3.webp'
@@ -620,7 +623,7 @@ const projetos = {
         nome: 'RetroRec',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/retrorec/principal.webp',
+        imagem: 'imagens/projetos/retrorec/capa.webp',
         descricao: {
             pt: 'Extensão do Chrome para gravar a tela, com visual inspirado em filmadoras antigas. Você escolhe uma aba, uma janela ou um monitor inteiro e grava com a sua voz, com o som do computador, com os dois misturados ou sem áudio. Ao parar, o vídeo aparece em uma prévia na própria página e só é baixado em .webm se você clicar em Baixar vídeo. Feita com HTML, CSS e JavaScript puros e Manifest V3, usando getDisplayMedia, MediaRecorder e a Web Audio API para misturar os áudios. Meu projeto de aprendizado de extensões de navegador.',
             en: 'Chrome extension for recording your screen, with a look inspired by old camcorders. You pick a tab, a window or a whole monitor and record with your voice, with the computer sound, with both mixed together or with no audio. When you stop, the video shows up in a preview on the page and is only downloaded as a .webm file if you click Download video. Built with plain HTML, CSS and JavaScript and Manifest V3, using getDisplayMedia, MediaRecorder and the Web Audio API to mix the audio. My learning project for browser extensions.'
@@ -633,6 +636,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Manifest V3', 'MediaRecorder', 'Web Audio API'],
         galeria: [
+            'imagens/projetos/retrorec/principal.webp',
             'imagens/projetos/retrorec/galeria-1.webp',
             'imagens/projetos/retrorec/galeria-2.webp',
             'imagens/projetos/retrorec/galeria-3.webp'
@@ -716,7 +720,7 @@ const projetos = {
         nome: 'Focus & Flow',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/focus-flow/hero.webp',
+        imagem: 'imagens/projetos/focus-flow/capa.webp',
         descricao: {
             pt: 'Dashboard de produtividade pessoal com notas, calendário e estatísticas — inspirado nas ferramentas que uso no dia a dia. Permite criar, editar e excluir notas e eventos, anexar arquivos ao calendário e importar dados via CSV ou JSON. Tudo armazenado localmente via localStorage, sem nenhum servidor. Em evolução contínua.',
             en: 'A personal productivity dashboard with notes, calendar and statistics — inspired by the tools I use every day. Allows creating, editing and deleting notes and events, attaching files to the calendar and importing data via CSV or JSON. Everything stored locally via localStorage, with no server. Continuously evolving.'
@@ -730,6 +734,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'localStorage', 'File API'],
         galeria: [
+            'imagens/projetos/focus-flow/hero.webp',
             'imagens/projetos/focus-flow/galeria-1.webp',
             'imagens/projetos/focus-flow/galeria-2.webp',
             'imagens/projetos/focus-flow/galeria-3.webp'
