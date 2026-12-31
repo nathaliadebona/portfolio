@@ -3,7 +3,7 @@ const projetos = {
         nome: 'Kairo',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/kairo/hero.webp',
+        imagem: 'imagens/projetos/kairo/capa.webp',
         descricao: {
             pt: 'App de gestão para assistentes virtuais e freelancers, nascido da minha própria rotina de trabalho. Reúne em um só lugar o que antes ficava espalhado entre Clockify, Notion e Google Sheets: registro de tempo, tarefas por cliente e controle financeiro.',
             en: 'Management app for virtual assistants and freelancers, born from my own work routine. It brings together in one place what used to be scattered across Clockify, Notion and Google Sheets: time tracking, client tasks and financial control.'
@@ -17,6 +17,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'localStorage', 'Flatpickr'],
         galeria : [
+            'imagens/projetos/kairo/hero.webp',
             'imagens/projetos/kairo/galeria-1.webp',
             'imagens/projetos/kairo/galeria-2.webp',
             'imagens/projetos/kairo/galeria-3.webp'
@@ -642,7 +643,7 @@ const projetos = {
         nome: 'Quotely',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/quotely/principal.webp',
+        imagem: 'imagens/projetos/quotely/capa.webp',
         descricao: {
             pt: 'Calculadora de orçamento para freelancers, com visual de recibo. Você cadastra os seus próprios serviços, escolhe se cobra por hora, dia ou projeto, ajusta as quantidades e liga a urgência (+20%) quando precisar. A nota na tela se atualiza enquanto você digita a marca, o cliente, a validade, o pagamento e as observações. Dá para copiar o orçamento como texto, pronto para o WhatsApp, ou baixar em PDF. Feito com HTML, CSS e JavaScript puros, com layout responsivo, diálogo nativo e atenção à acessibilidade.',
             en: 'Quote calculator for freelancers, designed like a paper receipt. You add your own services, choose whether to charge per hour, day or project, adjust the quantities and turn on a rush fee (+20%) when needed. The receipt on screen updates as you type the brand, the client, the validity, the payment method and the notes. You can copy the quote as text, ready for WhatsApp, or download it as a PDF. Built with plain HTML, CSS and JavaScript, with a responsive layout, a native dialog and a focus on accessibility.'
@@ -656,6 +657,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/quotely/principal.webp',
             'imagens/projetos/quotely/galeria-1.webp',
             'imagens/projetos/quotely/galeria-2.webp',
             'imagens/projetos/quotely/galeria-3.webp'
@@ -690,7 +692,7 @@ const projetos = {
         nome: 'CVfácil',
         tipo: 'backend',
         destaque: false,
-        imagem: 'imagens/projetos/cvfacil/principal.webp',
+        imagem: 'imagens/projetos/cvfacil/capa.webp',
         descricao: {
             pt: 'Criador de currículos: escolha entre 3 modelos e 4 cores, preencha os dados e veja o currículo se montar ao lado em tempo real. Dá para salvar vários currículos, abrir de novo para editar, duplicar para adaptar a outra vaga, buscar por nome, ordenar e baixar em PDF, com estilos de impressão em A4. Meu projeto de aprendizado de backend: Node.js e Express com uma API de rotas e banco de dados SQLite, validação de tudo o que chega no servidor, consultas protegidas contra SQL injection e textos inseridos com textContent para evitar XSS.',
             en: 'Resume builder: pick one of 3 layouts and 4 colors, fill in your details and watch the resume take shape next to the form in real time. You can save several resumes, reopen them to edit, duplicate one to tailor it to another job, search by name, sort and download as a PDF, with A4 print styles. My backend learning project: Node.js and Express with a routed API and a SQLite database, validation of everything the server receives, queries protected against SQL injection and texts inserted with textContent to avoid XSS.'
@@ -703,6 +705,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express', 'SQLite'],
         galeria: [
+            'imagens/projetos/cvfacil/principal.webp',
             'imagens/projetos/cvfacil/galeria-1.webp',
             'imagens/projetos/cvfacil/galeria-2.webp',
             'imagens/projetos/cvfacil/galeria-3.webp'
