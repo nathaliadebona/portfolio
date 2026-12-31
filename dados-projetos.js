@@ -395,7 +395,7 @@ const projetos = {
         nome: 'Nexon',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/nexon/principal.webp',
+        imagem: 'imagens/projetos/nexon/capa.webp',
         descricao: {
             pt: 'Landing page de uma startup B2B de SaaS fictícia especializada em automação com IA. O projeto mais ousado esteticamente: fundo escuro, efeitos de glow neon, glassmorphism no header e identidade visual gerada com IA. Bilíngue PT/EN com toggle de idioma e menu hambúrguer em painel.',
             en: 'Landing page for a fictional B2B SaaS startup specializing in AI automation. The boldest project aesthetically: dark background, neon glow effects, glassmorphism in the header and AI-generated visual identity. Bilingual PT/EN with language toggle and panel hamburger menu.'
@@ -409,6 +409,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Font Awesome', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/nexon/principal.webp',
             'imagens/projetos/nexon/galeria-1.webp',
             'imagens/projetos/nexon/galeria-2.webp',
             'imagens/projetos/nexon/galeria-3.webp'
@@ -419,7 +420,7 @@ const projetos = {
         nome: 'Holy Kitchen! V2',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/holy-kitchen-v2/principal.webp',
+        imagem: 'imagens/projetos/holy-kitchen-v2/capa.webp',
         descricao: {
             pt: 'Reconstrução completa do meu segundo site — agora com 13 páginas organizadas em hubs, JavaScript do zero ao avançado e identidade visual totalmente repensada. Inclui filtro de receitas, calculadora de porções proporcional, checklist interativo, modal de comparador de medidas, carrossel automático e validação customizada de formulários. A prova mais clara da minha evolução.',
             en: 'A complete rebuild of my second website — now with 13 pages organized into hubs, JavaScript from basics to advanced and a completely rethought visual identity. Includes a recipe filter, proportional serving calculator, interactive checklist, measurement converter modal, automatic carousel and custom form validation. The clearest proof of my evolution.'
@@ -433,6 +434,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/holy-kitchen-v2/principal.webp',
             'imagens/projetos/holy-kitchen-v2/galeria-1.webp',
             'imagens/projetos/holy-kitchen-v2/galeria-2.webp',
             'imagens/projetos/holy-kitchen-v2/galeria-3.webp'
@@ -443,7 +445,7 @@ const projetos = {
         nome: 'Navalha & Co.',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/navalha-co/principal.webp',
+        imagem: 'imagens/projetos/navalha-co/capa.webp',
         descricao: {
             pt: 'Site de uma barbearia premium fictícia na Vila Olímpia, reconstruído do zero com tudo que aprendi no caminho. Inclui modal de agendamento com dialog nativo reaproveitado pelos três barbeiros via dataset, galeria interativa com hover e scrollspy manual calculado via getBoundingClientRect. Nem sempre é o nicho que a gente escolheria — mas o resultado surpreendeu.',
             en: 'Website for a fictional premium barbershop in Vila Olímpia, rebuilt from scratch with everything I\'d learned along the way. Includes a booking modal with a native dialog reused by all three barbers via dataset, interactive gallery with hover effects and manual scrollspy calculated via getBoundingClientRect. Not always the niche you\'d choose — but the result was surprising.'
@@ -457,6 +459,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/navalha-co/principal.webp',
             'imagens/projetos/navalha-co/galeria-1.webp',
             'imagens/projetos/navalha-co/galeria-2.webp',
             'imagens/projetos/navalha-co/galeria-3.webp'
@@ -467,7 +470,7 @@ const projetos = {
         nome: 'Bossa & Static',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/bossa-static/hero.webp',
+        imagem: 'imagens/projetos/bossa-static/capa.webp',
         descricao: {
             pt: 'Loja virtual fictícia de discos nacionais e internacionais — meu primeiro e-commerce completo. Quatro páginas com carrinho funcional, filtro por categoria, cupom de desconto com validação, carrossel de depoimentos e modal de boas-vindas. Dados do carrinho persistem entre páginas via localStorage.',
             en: 'A fictional online store for national and international vinyl records — my first complete e-commerce project. Four pages with a functional cart, category filter, discount coupon with validation, testimonial carousel and welcome modal. Cart data persists between pages via localStorage.'
@@ -481,6 +484,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Font Awesome', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/bossa-static/hero.webp',
             'imagens/projetos/bossa-static/galeria-1.webp',
             'imagens/projetos/bossa-static/galeria-2.webp',
             'imagens/projetos/bossa-static/galeria-3.webp'
