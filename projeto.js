@@ -72,7 +72,7 @@ if (!projeto) {
 
     if (projeto.galeria) {
         document.getElementById('galeria-grade').innerHTML = projeto.galeria
-            .map((caminho, indice) => `<img src="${caminho}" alt="${projeto.nome} - tela ${indice + 1}">`)
+            .map((caminho, indice) => `<button type='button' class='galeria-botao'><img src="${caminho}" alt="${projeto.nome} - tela ${indice + 1}"></button>`)
             .join('');
     } else {
         document.getElementById('projeto-galeria').style.display = 'none';
@@ -92,9 +92,12 @@ if (!projeto) {
     const galeriaGrade = document.getElementById('galeria-grade');
 
     galeriaGrade.addEventListener('click', (event) => {
-        if (event.target.tagName === 'IMG') {
-            imagemAmpliada.src = event.target.src;
-            imagemAmpliada.alt = event.target.alt;
+        const botao = event.target.closest('.galeria-botao');
+
+        if (botao) {
+            const img = botao.querySelector('img');
+            imagemAmpliada.src = img.src;
+            imagemAmpliada.alt = img.alt;
             ampliadoModal.showModal();
         }
     });
