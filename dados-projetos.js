@@ -53,7 +53,7 @@ const projetos = {
         nome: 'Sprint',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/sprint-planner/principal.webp',
+        imagem: 'imagens/projetos/sprint-planner/capa.webp',
         descricao: {
             pt: 'Landing page de um planner fictício de rotina e produtividade, em estilo neo-brutalista: bordas grossas, sombras duras, adesivos levemente girados e botões que afundam ao clicar. As páginas do planner são desenhadas só com HTML e CSS, e a galeria rola na horizontal no celular. Construída pensando primeiro no celular.',
             en: 'Landing page for a fictional routine and productivity planner, in a neo-brutalist style: thick borders, hard shadows, slightly rotated stickers and buttons that press down on click. The planner pages are drawn with just HTML and CSS, and the gallery scrolls horizontally on mobile. Designed mobile-first.'
@@ -67,6 +67,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/sprint-planner/principal.webp',
             'imagens/projetos/sprint-planner/galeria-1.webp',
             'imagens/projetos/sprint-planner/galeria-2.webp',
             'imagens/projetos/sprint-planner/galeria-3.webp'
@@ -77,7 +78,7 @@ const projetos = {
         nome: 'Primeiro Commit',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/primeiro-commit/principal.webp',
+        imagem: 'imagens/projetos/primeiro-commit/capa.webp',
         descricao: {
             pt: 'Landing page de conversão para uma mentoria fictícia de front-end, pensada para quem quer sair do zero e chegar ao primeiro portfólio. O visual brinca com o Git: um terminal digita um commit no topo da página e a trilha da mentoria aparece como um git log. São sete seções, até um formulário de lista de espera com validação personalizada.',
             en: 'Conversion landing page for a fictional front-end mentorship, made for people who want to go from zero to their first portfolio. The look plays with Git: a terminal types a commit at the top of the page and the mentorship path appears as a git log. Seven sections lead to a waitlist form with custom validation.'
@@ -91,6 +92,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/primeiro-commit/principal.webp',
             'imagens/projetos/primeiro-commit/galeria-1.webp',
             'imagens/projetos/primeiro-commit/galeria-2.webp',
             'imagens/projetos/primeiro-commit/galeria-3.webp'
@@ -125,7 +127,7 @@ const projetos = {
         nome: 'Cherry Pop',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/cherry-pop/hero.webp',
+        imagem: 'imagens/projetos/cherry-pop/capa.webp',
         descricao: {
             pt: 'Loja fictícia de sorvetes e doces estilo retrô americano com visual bem diferente de tudo que havia feito antes. Além do carrinho de compras, trouxe duas funcionalidades inéditas: um quiz de personalidade que indica o sorvete ideal e um monte-seu-sundae interativo.',
             en: 'Fictional retro American-style ice cream and candy shop with a look very different from anything I had done before. In addition to the shopping cart, I brought two brand-new features: a personality quiz that suggests your ideal ice cream and an interactive build-your-own-sundae.'
@@ -139,6 +141,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'localStorage'],
         galeria: [
+            'imagens/projetos/cherry-pop/hero.webp',
             'imagens/projetos/cherry-pop/galeria-1.webp',
             'imagens/projetos/cherry-pop/galeria-2.webp',
             'imagens/projetos/cherry-pop/galeria-3.webp'
@@ -149,7 +152,7 @@ const projetos = {
         nome: 'Holly Desserts',
         tipo: 'pagina-unica',
         destaque: false,
-        imagem: 'imagens/projetos/holly-desserts/principal.webp',
+        imagem: 'imagens/projetos/holly-desserts/capa.webp',
         descricao: {
             pt: 'Um dos primeiros projetos que fiz sozinha, depois de alguns sites feitos acompanhando um curso. É uma página simples com a receita de cookies, em HTML e CSS básicos. Longe de ser bonito, mas foi um passo importante na minha evolução.',
             en: 'One of the first projects I built on my own, after a few sites made while following a course. A simple page with a cookie recipe, built with basic HTML and CSS. Far from beautiful, but an important step in my progress.'
@@ -163,6 +166,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS'],
         galeria: [
+            'imagens/projetos/holly-desserts/principal.webp',
             'imagens/projetos/holly-desserts/galeria-1.webp'
         ]
     },
