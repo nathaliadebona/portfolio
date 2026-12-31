@@ -520,7 +520,7 @@ const projetos = {
         nome: 'Frontend Quiz',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/frontend-quiz/principal.webp',
+        imagem: 'imagens/projetos/frontend-quiz/capa.webp',
         descricao: {
             pt: 'Quiz interativo de múltipla escolha sobre HTML, CSS, JavaScript e acessibilidade, baseado num desafio do Frontend Mentor. Quatro temas com ícones e cores próprios, feedback visual imediato a cada resposta, placar ao final e tema claro/escuro. Foi onde aprendi a estruturar dados em JSON e a renderizar a interface dinamicamente a partir deles.',
             en: 'An interactive multiple-choice quiz on HTML, CSS, JavaScript and accessibility, based on a Frontend Mentor challenge. Four themes with their own icons and colors, immediate visual feedback on each answer, a final score and light/dark theme. This is where I learned to structure data in JSON and render the interface dynamically from it.'
@@ -534,6 +534,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         galeria: [
+            'imagens/projetos/frontend-quiz/principal.webp',
             'imagens/projetos/frontend-quiz/galeria-1.webp',
             'imagens/projetos/frontend-quiz/galeria-2.webp',
             'imagens/projetos/frontend-quiz/galeria-3.webp'
@@ -569,7 +570,7 @@ const projetos = {
         nome: 'Password Generator',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/password-generator/principal.webp',
+        imagem: 'imagens/projetos/password-generator/capa.webp',
         descricao: {
             pt: 'Gerador de senhas customizável baseado num desafio do Frontend Mentor: escolha o tamanho (5 a 20 caracteres) e os tipos de caracteres, veja o nível de força em quatro graus (muito fraca a forte) com texto e barras coloridas, e copie com um clique. Slider com preenchimento progressivo até o polegar, tema escuro, layout responsivo e acessibilidade básica.',
             en: 'A customizable password generator based on a Frontend Mentor challenge: choose the length (5 to 20 characters) and character types, see the strength level in four grades (too weak to strong) with text and colored bars, and copy with one click. Slider with progressive fill up to the thumb, dark theme, responsive layout and basic accessibility.'
@@ -591,7 +592,7 @@ const projetos = {
         nome: 'Patinhas & Cia',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/patinhas-e-cia/principal.webp',
+        imagem: 'imagens/projetos/patinhas-e-cia/capa.webp',
         descricao: {
             pt: 'Sistema de agendamento para um pet shop fictício com duas frentes: uma área para tutores navegarem pelos serviços e marcarem horários, e um painel da equipe com login simulado para gerenciar a agenda diária, status e pagamentos. Horários disponíveis calculados a partir da duração do serviço e horário de funcionamento, com domingos e datas passadas bloqueados. Layout mobile-first com animações que respeitam prefers-reduced-motion.',
             en: 'A scheduling system for a fictional pet shop with two sides: a tutor area to browse services and book time slots, and a staff panel with a simulated login to manage the daily agenda, status and payments. Available slots calculated from the service duration and opening hours, with Sundays and past dates blocked. Mobile-first layout with animations that respect prefers-reduced-motion.'
@@ -605,6 +606,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'localStorage'],
         galeria: [
+            'imagens/projetos/patinhas-e-cia/principal.webp',
             'imagens/projetos/patinhas-e-cia/galeria-1.webp',
             'imagens/projetos/patinhas-e-cia/galeria-2.webp',
             'imagens/projetos/patinhas-e-cia/galeria-3.webp'
