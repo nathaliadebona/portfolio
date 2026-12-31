@@ -285,7 +285,7 @@ const projetos = {
         nome: 'Glow Republic',
         tipo: 'varias-paginas',
         destaque: true,
-        imagem: 'imagens/projetos/glow-republic/hero.webp',
+        imagem: 'imagens/projetos/glow-republic/capa.webp',
         descricao: {
             pt: 'Site de uma marca de skincare vegano voltada ao público jovem, evoluído para um e-commerce com aparência real. Oito páginas interligadas, com carrinho funcional salvo no localStorage, modal de produtos, filtro por categoria, barra de aviso e selos de confiança. Também tem validação customizada de formulário, contador animado com IntersectionObserver e tag flutuante com @keyframes. Uma vitrine do meu crescimento com JavaScript.',
             en: 'Website for a vegan skincare brand targeting young audiences, evolved into an e-commerce site with a realistic look. Eight interconnected pages, with a working cart saved in localStorage, product modal, category filter, announcement bar and trust badges. It also has custom form validation, an animated counter with IntersectionObserver and a floating tag with @keyframes. A showcase of my JavaScript growth.'
@@ -299,6 +299,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'localStorage', 'IntersectionObserver'],
         galeria: [
+            'imagens/projetos/glow-republic/hero.webp',
             'imagens/projetos/glow-republic/galeria-1.webp',
             'imagens/projetos/glow-republic/galeria-2.webp',
             'imagens/projetos/glow-republic/galeria-3.webp'
@@ -677,6 +678,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express', 'SQLite', 'PDF.js'],
         galeria: [
+            'imagens/projetos/aprove/principal.webp',
             'imagens/projetos/aprove/galeria-1.webp',
             'imagens/projetos/aprove/galeria-2.webp',
             'imagens/projetos/aprove/galeria-3.webp'
