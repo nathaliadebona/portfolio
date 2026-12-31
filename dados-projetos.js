@@ -664,7 +664,7 @@ const projetos = {
         nome: 'Aprovê',
         tipo: 'backend',
         destaque: true,
-        imagem: 'imagens/projetos/aprove/principal.webp',
+        imagem: 'imagens/projetos/aprove/capa.webp',
         descricao: {
             pt: 'Portal de aprovação de materiais para quem cria artes e apresentações para clientes. Quem envia cria o projeto, sobe imagens e PDFs e compartilha um link com senha. O cliente não precisa de conta: ele comenta clicando em cima do material e aprova ou pede ajuste em cada imagem ou página. Os comentários podem ser respondidos, e o painel mostra o status de cada projeto. Foi meu mergulho no backend com Node, Express e SQLite: contas, senhas protegidas, upload de arquivos, PDFs exibidos página por página e site em português e inglês. Visual colorido, com contornos grossos, sombras duras e botões grandes.',
             en: 'Material approval portal for people who create artwork and presentations for clients. The sender creates a project, uploads images and PDFs and shares a password-protected link. Clients do not need an account: they click on the material to comment, then approve it or request changes on each image or page. Comments can be answered, and the dashboard shows the status of every project. This was my deep dive into backend with Node, Express and SQLite: accounts, hashed passwords, file uploads, PDFs shown page by page and a site in Portuguese and English. Colorful look with thick outlines, hard shadows and big buttons.'

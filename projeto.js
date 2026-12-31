@@ -23,6 +23,10 @@ if (!projeto) {
     imagem.src = projeto.imagem;
     imagem.alt = projeto.nome;
 
+    if (projeto.imagem.endsWith('capa.webp')) {
+        imagem.classList.add('capa');
+    }
+
     let htmlInfos = `
         <div>
             <span class="info-rotulo" data-pt="Tipo" data-en="Type">Tipo</span>
