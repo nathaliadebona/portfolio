@@ -175,7 +175,7 @@ const projetos = {
         nome: 'Holy Kitchen! V1',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/holy-kitchen/principal.webp',
+        imagem: 'imagens/projetos/holy-kitchen/capa.webp',
         descricao: {
             pt: 'Site de receitas culinárias com várias páginas: receitas doces e salgadas, dicas, contato e menu hambúrguer. Foi o meu primeiro site multi-páginas — um salto claro em relação ao anterior, mesmo que a estética ainda estivesse engatinhando.',
             en: 'A culinary recipe website with multiple pages: sweet and savory recipes, tips, contact and a hamburger menu. It was my first multi-page website — a clear step up from the previous one, even though the aesthetic was still finding its footing.'
@@ -189,6 +189,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS'],
         galeria: [
+            'imagens/projetos/holy-kitchen/principal.webp',
             'imagens/projetos/holy-kitchen/galeria-1.webp',
             'imagens/projetos/holy-kitchen/galeria-2.webp',
             'imagens/projetos/holy-kitchen/galeria-3.webp'
@@ -199,7 +200,7 @@ const projetos = {
         nome: 'CâmbioFácil',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/cambio-facil/hero.webp',
+        imagem: 'imagens/projetos/cambio-facil/capa.webp',
         descricao: {
             pt: 'Conversor de moedas entre BRL, USD, EUR e GBP com taxas fixas. Meu primeiro projeto focado em JavaScript — foi aqui que aprendi a usar objetos como tabela de dados, notação de colchetes para acesso dinâmico e validação de entrada. Simples, mas cheio de lógica.',
             en: 'A currency converter between BRL, USD, EUR and GBP with fixed rates. My first JavaScript-focused project — this is where I learned to use objects as data tables, bracket notation for dynamic access and input validation. Simple, but full of logic.'
@@ -213,6 +214,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/cambio-facil/hero.webp',
             'imagens/projetos/cambio-facil/galeria-1.webp',
             'imagens/projetos/cambio-facil/galeria-2.webp'
         ]
@@ -222,7 +224,7 @@ const projetos = {
         nome: 'TaskFlow',
         tipo: 'app',
         destaque: false,
-        imagem: 'imagens/projetos/task-flow/principal.webp',
+        imagem: 'imagens/projetos/task-flow/capa.webp',
         descricao: {
             pt: 'App de lista de tarefas para freelancers e pequenos empreendedores. Permite adicionar, marcar como concluída, excluir tarefas e limpar as concluídas de uma vez. Os dados persistem entre recarregamentos via localStorage. Foi onde aprendi a criar elementos dinamicamente com createElement e a organizar código em funções reutilizáveis.',
             en: 'A task list app for freelancers and small entrepreneurs. Allows adding, marking as complete, deleting tasks and clearing completed ones at once. Data persists between reloads via localStorage. This is where I learned to create elements dynamically with createElement and organize code into reusable functions.'
@@ -244,7 +246,7 @@ const projetos = {
         nome: 'Café Velvet',
         tipo: 'varias-paginas',
         destaque: false,
-        imagem: 'imagens/projetos/cafe-velvet/hero.webp',
+        imagem: 'imagens/projetos/cafe-velvet/capa.webp',
         descricao: {
             pt: 'Site institucional de uma cafeteria fictícia em Florianópolis, com cinco páginas: Home, Sobre, Cardápio, Galeria e Contato. Nasceu como um dos meus primeiros projetos completos e foi totalmente redesenhado, com visual aconchegante e artesanal, abordagem mobile-first, menu em botão no celular, cardápio em lista com pontilhado, galeria em mural com colunas CSS e formulário estilizado. As imagens foram otimizadas para WebP (de 37 MB para cerca de 0,5 MB) e todas as páginas chegam a 100 em Acessibilidade, Boas práticas e SEO no Lighthouse.',
             en: 'Institutional website for a fictional coffee shop in Florianópolis, with five pages: Home, About, Menu, Gallery and Contact. It started as one of my first complete projects and was fully redesigned, with a cozy, handcrafted look, a mobile-first approach, a button menu on mobile, a menu list with dotted leaders, a masonry gallery built with CSS columns and a styled contact form. Images were optimized to WebP (from 37 MB down to about 0.5 MB) and every page scores 100 in Accessibility, Best Practices and SEO on Lighthouse.'
@@ -258,6 +260,7 @@ const projetos = {
         },
         tecnologias: ['HTML', 'CSS', 'JavaScript', 'Google Fonts'],
         galeria: [
+            'imagens/projetos/cafe-velvet/hero.webp',
             'imagens/projetos/cafe-velvet/galeria-1.webp',
             'imagens/projetos/cafe-velvet/galeria-2.webp',
             'imagens/projetos/cafe-velvet/galeria-3.webp'
